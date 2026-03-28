@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "name": "WHI-Tailscale-WSL-SSH",
+      "direction": "Inbound",
+      "action": "Allow",
+      "protocol": "TCP",
+      "localPort": 2222,
+      "remoteAddresses": [
+        "100.64.0.0/10"
+      ],
+      "profile": "Private"
+    },
+    {
+      "name": "WHI-Tailscale-RDP",
+      "direction": "Inbound",
+      "action": "Allow",
+      "protocol": "TCP",
+      "localPort": 3389,
+      "remoteAddresses": [
+        "100.64.0.0/10"
+      ],
+      "profile": "Private"
+    }
+  ]
+}
