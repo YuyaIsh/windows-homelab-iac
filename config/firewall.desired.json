@@ -21,6 +21,17 @@
         "100.64.0.0/10"
       ],
       "profile": "Private"
+    },
+    {
+      "name": "WHI-Tailscale-SMB",
+      "direction": "Inbound",
+      "action": "Allow",
+      "protocol": "TCP",
+      "localPort": 445,
+      "remoteAddresses": [
+        "100.64.0.0/10"
+      ],
+      "profile": "Private"
     }
   ]
 }
